@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#100c20">
+<title>Contact — Wardn</title>
+<meta name="description" content="Talk to Wardn. Tell us what worries you and we will reply within one working day. Incident line open 24/7.">
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/footer.css">
+<script>
+/* Open the page with a dissolve and rounded sections. */
+(function(){
+  var h = document.documentElement;
+  if (!h) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var d = null;
+  try { d = sessionStorage.getItem('pt'); } catch(e){ return; }
+  if (!d) return;
+  try { sessionStorage.removeItem('pt'); } catch(e){}
+  h.classList.add('pt-in');
+})();
+</script>
+<script src="assets/lenis.min.js" defer></script>
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="topbar">
+    <a class="brand" href="index.html" aria-label="Wardn home">
+      <span class="mark"><svg viewBox="0 0 376 234" aria-hidden="true"><path fill="currentColor" d="M120 110C120 112.209 121.791 114 124 114C126.209 114 128 112.209 128 110V30C128 13.4315 141.431 0 158 0H218C234.569 0 248 13.4315 248 30V110C248 112.209 249.791 114 252 114C254.209 114 256 112.209 256 110V30C256 13.4315 269.431 0 286 0H346C362.569 0 376 13.4315 376 30V90C376 106.569 362.569 120 346 120H342C325.431 120 312 133.431 312 150V204C312 220.569 298.569 234 282 234H222C205.431 234 192 220.569 192 204V124C192 121.791 190.209 120 188 120C185.791 120 184 121.791 184 124V204C184 220.569 170.569 234 154 234H94C77.4315 234 64 220.569 64 204V150C64 133.431 50.5685 120 34 120H30C13.4315 120 0 106.569 0 90V30C0 13.4315 13.4315 0 30 0H90C106.569 0 120 13.4315 120 30V110Z"/></svg></span>
+      <span>WARDN</span>
+    </a>
+    <nav class="pillnav" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact us</a>
+    </nav>
+    <a class="btn" href="mailto:hello@wardn.io">
+      <span class="circle"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      <span>Email us</span>
+    </a>
+  </div>
+
+  <div class="pagehead">
+    <p class="caps eyebrow">Contact</p>
+    <h1>Tell us what worries you.</h1>
+    <p class="lead">A short note is enough. Tell us your team size and your deadline, and we will reply within one working day.</p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="band" aria-labelledby="contact-form-title">
+    <p class="caps eyebrow">Send a note</p>
+    <h2 id="contact-form-title">Start a conversation.</h2>
+
+    <div class="contactgrid">
+      <form data-contact novalidate aria-describedby="form-status">
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Alex Reed">
+          </div>
+          <div class="field">
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="alex@company.com">
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" autocomplete="organization" placeholder="Company name">
+          </div>
+          <div class="field">
+            <label for="size">Team size</label>
+            <select id="size" name="size">
+              <option value="">Select</option>
+              <option>1–20</option>
+              <option>21–50</option>
+              <option>51–200</option>
+              <option>200+</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">What worries you?</label>
+          <textarea id="message" name="message" required placeholder="An audit date, a strange login, or just a feeling."></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">
+            <span class="circle"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+            <span>Send note</span>
+          </button>
+        </div>
+        <p class="status" id="form-status" data-status role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="details">
+        <div class="detail">
+          <p class="k">Email</p>
+          <a href="mailto:hello@wardn.io">hello@wardn.io</a>
+        </div>
+        <div class="detail">
+          <p class="k">Incident line</p>
+          <a href="tel:+442079460812">+44 20 7946 0812</a>
+          <p>Answered 24/7, every day.</p>
+        </div>
+        <div class="detail">
+          <p class="k">Office</p>
+          <p>12 Cursitor Street<br>London EC4A 1LT</p>
+        </div>
+        <div class="detail">
+          <p class="k">Hours</p>
+          <p>Mon–Fri, 09:00–18:00 GMT</p>
+        </div>
+        <div class="callout">
+          <p><strong>Under attack now?</strong> Call the incident line. Do not wait for a form reply.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="next">
+    <p class="caps eyebrow">What happens next</p>
+    <h2 id="next">Three steps, one week.</h2>
+    <div class="notes">
+      <div class="note">
+        <h4>We reply</h4>
+        <p>Within one working day, from a real person, with two or three questions.</p>
+      </div>
+      <div class="note">
+        <h4>We talk</h4>
+        <p>A 30-minute call. We look at the estate and the deadline you are working to.</p>
+      </div>
+      <div class="note">
+        <h4>We scope</h4>
+        <p>A short written plan and a price. No slides, no pressure, no retainer you did not ask for.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div>
+      <a class="brand" href="index.html" aria-label="Wardn home">
+        <span class="mark"><svg viewBox="0 0 376 234" aria-hidden="true"><path fill="currentColor" d="M120 110C120 112.209 121.791 114 124 114C126.209 114 128 112.209 128 110V30C128 13.4315 141.431 0 158 0H218C234.569 0 248 13.4315 248 30V110C248 112.209 249.791 114 252 114C254.209 114 256 112.209 256 110V30C256 13.4315 269.431 0 286 0H346C362.569 0 376 13.4315 376 30V90C376 106.569 362.569 120 346 120H342C325.431 120 312 133.431 312 150V204C312 220.569 298.569 234 282 234H222C205.431 234 192 220.569 192 204V124C192 121.791 190.209 120 188 120C185.791 120 184 121.791 184 124V204C184 220.569 170.569 234 154 234H94C77.4315 234 64 220.569 64 204V150C64 133.431 50.5685 120 34 120H30C13.4315 120 0 106.569 0 90V30C0 13.4315 13.4315 0 30 0H90C106.569 0 120 13.4315 120 30V110Z"/></svg></span>
+        <span>WARDN</span>
+      </a>
+      <p class="foot-p">Security sold as comfort. Monitoring, compliance and testing for teams that would rather get on with the work.</p>
+    </div>
+    <a class="btn" href="mailto:hello@wardn.io">
+      <span class="circle"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      <span>Email us</span>
+    </a>
+  </div>
+  <nav class="foot-cols" aria-label="Footer">
+    <div class="foot-col">
+      <h3>Services</h3>
+      <a href="services.html#watch">Always-on watch</a>
+      <a href="services.html#compliance">Compliance on autopilot</a>
+      <a href="services.html#testing">Steady pen testing</a>
+      <a href="pricing.html">Pricing</a>
+    </div>
+    <div class="foot-col">
+      <h3>Company</h3>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="index.html#partners">Partners</a>
+    </div>
+    <div class="foot-col">
+      <h3>Talk to us</h3>
+      <a href="mailto:hello@wardn.io">hello@wardn.io</a>
+      <a href="tel:+442079460812">+44 20 7946 0812</a>
+      <p>12 Cursitor Street, London EC4A 1LT</p>
+    </div>
+  </nav>
+  <div class="foot-bottom">
+    <span>© 2026 Wardn. All rights reserved.</span>
+    <span>Incident line open 24/7 · <a href="#top">Back to top</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

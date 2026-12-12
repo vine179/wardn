@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#100c20">
+<title>About — Wardn</title>
+<meta name="description" content="Wardn is a security team for teams that have no security team. Meet the people, the values and the numbers.">
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/footer.css">
+<script>
+/* Open the page with a dissolve and rounded sections. */
+(function(){
+  var h = document.documentElement;
+  if (!h) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var d = null;
+  try { d = sessionStorage.getItem('pt'); } catch(e){ return; }
+  if (!d) return;
+  try { sessionStorage.removeItem('pt'); } catch(e){}
+  h.classList.add('pt-in');
+})();
+</script>
+<script src="assets/lenis.min.js" defer></script>
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="topbar">
+    <a class="brand" href="index.html" aria-label="Wardn home">
+      <span class="mark"><svg viewBox="0 0 376 234" aria-hidden="true"><path fill="currentColor" d="M120 110C120 112.209 121.791 114 124 114C126.209 114 128 112.209 128 110V30C128 13.4315 141.431 0 158 0H218C234.569 0 248 13.4315 248 30V110C248 112.209 249.791 114 252 114C254.209 114 256 112.209 256 110V30C256 13.4315 269.431 0 286 0H346C362.569 0 376 13.4315 376 30V90C376 106.569 362.569 120 346 120H342C325.431 120 312 133.431 312 150V204C312 220.569 298.569 234 282 234H222C205.431 234 192 220.569 192 204V124C192 121.791 190.209 120 188 120C185.791 120 184 121.791 184 124V204C184 220.569 170.569 234 154 234H94C77.4315 234 64 220.569 64 204V150C64 133.431 50.5685 120 34 120H30C13.4315 120 0 106.569 0 90V30C0 13.4315 13.4315 0 30 0H90C106.569 0 120 13.4315 120 30V110Z"/></svg></span>
+      <span>WARDN</span>
+    </a>
+    <nav class="pillnav" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="contact.html">Contact us</a>
+    </nav>
+    <a class="btn" href="contact.html">
+      <span class="circle"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      <span>Let's Connect</span>
+    </a>
+  </div>
+
+  <div class="pagehead">
+    <p class="caps eyebrow">About</p>
+    <h1>We sell calm, not fear.</h1>
+    <p class="lead">Wardn is a security team for teams that have no security team. We take the alerts, the audits and the worry, and give back a quiet working day.</p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="band" aria-labelledby="why">
+    <p class="caps eyebrow">Why we exist</p>
+    <h2 id="why">Security should feel like a service, not a siren.</h2>
+    <div class="hr"></div>
+    <p>We started in 2014, after too many late nights spent explaining an outage that a calm monitoring team would have stopped in minutes. Most teams do not need a bigger dashboard. They need someone who answers the phone, fixes the problem and writes it down in plain English.</p>
+    <p>So that is what we built. A small group of analysts, testers and compliance people who work one calendar, not one crisis at a time. No fear selling, no jargon, no 60-page reports that nobody reads.</p>
+
+    <div class="stats">
+      <div class="stat"><b>12</b><span>Years in business</span></div>
+      <div class="stat"><b>140+</b><span>Teams under watch</span></div>
+      <div class="stat"><b>99.99%</b><span>Monitoring uptime</span></div>
+      <div class="stat"><b>24/7</b><span>Incident line</span></div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="values">
+    <p class="caps eyebrow">How we work</p>
+    <h2 id="values">Three rules we keep.</h2>
+    <div class="values">
+      <div class="value">
+        <h3>Quiet by default</h3>
+        <p>We fix first, then explain. You hear from us when it matters, not when a sensor sneezes.</p>
+      </div>
+      <div class="value">
+        <h3>Evidence over noise</h3>
+        <p>Every alert has a reason and a next step. Every report says what changed and what it cost.</p>
+      </div>
+      <div class="value">
+        <h3>People first</h3>
+        <p>You get a named analyst, not a ticket queue. The same person learns your estate and stays with it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="team">
+    <p class="caps eyebrow">The team</p>
+    <h2 id="team">Small on purpose.</h2>
+    <p>Four leads, one shared rota. The people who sell the work are the people who do it.</p>
+    <div class="people">
+      <div class="person">
+        <div class="avatar" aria-hidden="true">MO</div>
+        <h4>Mara Okonkwo</h4>
+        <span>Founder and principal analyst</span>
+      </div>
+      <div class="person">
+        <div class="avatar" aria-hidden="true">DC</div>
+        <h4>Dev Chandra</h4>
+        <span>Head of response</span>
+      </div>
+      <div class="person">
+        <div class="avatar" aria-hidden="true">IF</div>
+        <h4>Ines Ferreira</h4>
+        <span>Compliance lead</span>
+      </div>
+      <div class="person">
+        <div class="avatar" aria-hidden="true">TB</div>
+        <h4>Tomas Berg</h4>
+        <span>Head of testing</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="band cta-band" aria-labelledby="about-cta">
+    <div>
+      <h2 id="about-cta">Come and meet the rota.</h2>
+      <p>A 30-minute call, no slides. Bring the thing that keeps you up at night and we will tell you how we would handle it.</p>
+    </div>
+    <div class="hero-actions">
+      <a class="btn" href="contact.html">
+        <span class="circle"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        <span>Talk to us</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div>
+      <a class="brand" href="index.html" aria-label="Wardn home">
+        <span class="mark"><svg viewBox="0 0 376 234" aria-hidden="true"><path fill="currentColor" d="M120 110C120 112.209 121.791 114 124 114C126.209 114 128 112.209 128 110V30C128 13.4315 141.431 0 158 0H218C234.569 0 248 13.4315 248 30V110C248 112.209 249.791 114 252 114C254.209 114 256 112.209 256 110V30C256 13.4315 269.431 0 286 0H346C362.569 0 376 13.4315 376 30V90C376 106.569 362.569 120 346 120H342C325.431 120 312 133.431 312 150V204C312 220.569 298.569 234 282 234H222C205.431 234 192 220.569 192 204V124C192 121.791 190.209 120 188 120C185.791 120 184 121.791 184 124V204C184 220.569 170.569 234 154 234H94C77.4315 234 64 220.569 64 204V150C64 133.431 50.5685 120 34 120H30C13.4315 120 0 106.569 0 90V30C0 13.4315 13.4315 0 30 0H90C106.569 0 120 13.4315 120 30V110Z"/></svg></span>
+        <span>WARDN</span>
+      </a>
+      <p class="foot-p">Security sold as comfort. Monitoring, compliance and testing for teams that would rather get on with the work.</p>
+    </div>
+    <a class="btn" href="contact.html">
+      <span class="circle"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+      <span>Let's Connect</span>
+    </a>
+  </div>
+  <nav class="foot-cols" aria-label="Footer">
+    <div class="foot-col">
+      <h3>Services</h3>
+      <a href="services.html#watch">Always-on watch</a>
+      <a href="services.html#compliance">Compliance on autopilot</a>
+      <a href="services.html#testing">Steady pen testing</a>
+      <a href="pricing.html">Pricing</a>
+    </div>
+    <div class="foot-col">
+      <h3>Company</h3>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="index.html#partners">Partners</a>
+    </div>
+    <div class="foot-col">
+      <h3>Talk to us</h3>
+      <a href="mailto:hello@wardn.io">hello@wardn.io</a>
+      <a href="tel:+442079460812">+44 20 7946 0812</a>
+      <p>12 Cursitor Street, London EC4A 1LT</p>
+    </div>
+  </nav>
+  <div class="foot-bottom">
+    <span>© 2026 Wardn. All rights reserved.</span>
+    <span>Incident line open 24/7 · <a href="#top">Back to top</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
